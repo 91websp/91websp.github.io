@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-          'juceasvinp.cc',	    
+          'yvjqtwrycw.cc',	    
 ];
                                                                                                                   
 var JumpPage="https://91sos.com";
