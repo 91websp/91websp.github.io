@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-          'onprtvwc.cc',	    
+          'fmrtktail.cc',	    
 ];
                                                                                                                   
 var JumpPage="https://91sos.com";
