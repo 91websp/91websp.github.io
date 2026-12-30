@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-          'fmrtktail.cc',	    
+          'emtuvvpa.cc',	    
 ];
                                                                                                                   
 var JumpPage="https://91sos.com";
